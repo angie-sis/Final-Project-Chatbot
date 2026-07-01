@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Gemini Chatbot</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+	<main class="app-shell">
+		<section class="hero-card">
+			<div class="hero-copy">
+				<p class="eyebrow">Education Bot</p>
+				<h1>Asisten belajar yang menjelaskan, memberi kuis, dan merekomendasikan langkah berikutnya.</h1>
+				<p class="lead">Chatbot ini dirancang untuk membantu belajar: jelaskan materi, minta ringkasan, buat latihan soal, lalu lanjutkan ke topik berikutnya.</p>
+				<div class="feature-pills" aria-label="Fitur utama">
+					<span>Memory ringan</span>
+					<span>Rekomendasi topik</span>
+					<span>Mode kuis</span>
+				</div>
+			</div>
+
+			<div class="chat-panel">
+				<div class="chat-panel__header">
+					<div>
+						<p class="chat-title">Nara Tutor</p>
+						<p class="chat-subtitle">Tutor belajar berbasis Gemini dan Express</p>
+					</div>
+					<span class="status-pill">Study mode</span>
+				</div>
+
+				<div class="quick-actions" aria-label="Aksi cepat">
+					<button type="button" data-prompt="Jelaskan topik ini dengan bahasa sederhana dan beri contoh: ">Jelaskan sederhana</button>
+					<button type="button" data-prompt="Buat ringkasan singkat dan poin penting dari topik berikut: ">Ringkas materi</button>
+					<button type="button" data-prompt="Buat 5 soal kuis singkat beserta jawabannya tentang: ">Buat kuis</button>
+					<button type="button" data-prompt="Rekomendasikan topik belajar berikutnya setelah mempelajari: ">Rekomendasi topik</button>
+				</div>
+
+				<div id="chat-box" class="chat-box" aria-live="polite" aria-label="Percakapan chatbot"></div>
+
+				<form id="chat-form" class="chat-form">
+					<label class="sr-only" for="user-input">Tulis pesan</label>
+					<textarea id="user-input" rows="1" placeholder="Tulis materi, pertanyaan, atau topik belajar di sini..." autocomplete="off"></textarea>
+					<button type="submit">Kirim</button>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<script src="/script.js"></script>
+</body>
+</html>
