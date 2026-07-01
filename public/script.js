@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	const welcomeMessage = createMessageElement(
 		'model',
-		'Silakan kirim pesan. Saya akan menjawab lewat Gemini.'
+		'Silakan kirim pesan. Learn.ai akan menjawab lewat Gemini.'
 	);
 	chatBox.appendChild(welcomeMessage);
 

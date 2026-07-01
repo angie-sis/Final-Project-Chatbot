@@ -70,21 +70,17 @@ body {
 }
 
 .hero-card {
-	width: min(1180px, 100%);
-	max-width: 16ch;
-	grid-template-columns: 1fr;
-	font-size: clamp(1.75rem, 3vw, 3.05rem);
-	line-height: 1.08;
-	letter-spacing: -0.04em;
+	width: min(1320px, 100%);
+	display: grid;
+	grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+	gap: 28px;
+	padding: 28px;
 	border: 1px solid var(--panel-border);
 	border-radius: 32px;
 	background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(249, 244, 255, 0.68));
 	backdrop-filter: blur(18px) saturate(1.05);
 	box-shadow: var(--shadow);
-	max-width: 58ch;
-	margin: 16px 0 0;
-	font-size: 0.95rem;
-	line-height: 1.65;
+	align-items: stretch;
 }
 
 .hero-card::before {
@@ -99,9 +95,9 @@ body {
 }
 
 .hero-copy {
-	padding: 10px 8px 0;
+	padding: 8px 4px 4px;
 	align-self: center;
-	max-width: 760px;
+	max-width: 100%;
 	position: relative;
 	z-index: 1;
 }
@@ -164,6 +160,7 @@ body {
 	height: 100%;
 	min-height: 600px;
 	padding: 18px;
+	width: 100%;
 	border: 1px solid var(--panel-border);
 	border-radius: 28px;
 	background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(245, 251, 255, 0.74));
@@ -367,7 +364,7 @@ body {
 
 @media (max-width: 640px) {
 	body {
-		padding: 14px;
+		grid-template-columns: 1fr;
 	}
 
 	.app-shell {
